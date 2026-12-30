@@ -3,7 +3,7 @@ Regenerates the 1D-4D descriptor table for the 20 standard amino acids (RDKit 20
 Variants: published (as first submitted, "Glu" = C5H8O4), corrected (Glu = C5H9NO4; used in the revision),
           stereo (L configuration written explicitly), charged (pH 7 ionisation), charged_HIP (as charged, His protonated),
           sidechain_charged (ionised side chains, neutral backbone).
-Usage: python generate_descriptors_corrected.py OUTDIR
+Usage: python generate_descriptors.py OUTDIR
 """
 import re, sys, json, pickle, warnings
 import numpy as np, pandas as pd
