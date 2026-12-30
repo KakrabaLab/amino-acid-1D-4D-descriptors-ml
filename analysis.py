@@ -1,4 +1,4 @@
-"""analysis.py - core functions for the revised unsupervised analysis."""
+"""analysis.py - core functions for the unsupervised analysis."""
 import itertools, numpy as np, pandas as pd
 from scipy.spatial.distance import pdist, squareform
 from scipy.cluster.hierarchy import linkage, cophenet, fcluster, leaves_list
