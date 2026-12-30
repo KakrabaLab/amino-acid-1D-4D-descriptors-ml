@@ -1,4 +1,4 @@
-"""revision_analysis.py - core functions for the revised unsupervised analysis (same settings and seeds as the original workflow)."""
+"""analysis.py - core functions for the revised unsupervised analysis."""
 import itertools, numpy as np, pandas as pd
 from scipy.spatial.distance import pdist, squareform
 from scipy.cluster.hierarchy import linkage, cophenet, fcluster, leaves_list
