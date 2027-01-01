@@ -5,3 +5,4 @@
 - code/analysis.py: clustering, validation, consensus and permutation functions
 - code/analyses.ipynb: record of all revision runs with outputs (paths are those of the machine it ran on)
 - figures/: Figs. 1-7 at 400 dpi
+- supplementary Table S1
